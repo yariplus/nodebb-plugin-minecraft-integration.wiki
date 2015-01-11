@@ -1,6 +1,7 @@
 Welcome to the nodebb-widget-minecraft-essentials wiki!
 
-1. Server Configuration
+1. Getting Started
+    * Server Configuration
     * ServerListPing and Query
     * RCON
 1. Forum Addons
